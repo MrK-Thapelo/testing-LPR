@@ -1,0 +1,3 @@
+frame_number,timestamp,class_id,class_name,confidence,x1,y1,x2,y2,bbox_width,bbox_height,ocr_raw_text,ocr_cleaned_text,ocr_confidence
+115,2026-08-11 11:41:22.644,0,License_Plate,0.6042,351,440,476,544,125,104,,,0.0
+116,2026-08-11 11:41:23.033,0,License_Plate,0.6042,351,440,476,544,125,104,,,0.0
